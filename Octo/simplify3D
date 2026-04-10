@@ -1,0 +1,7 @@
+{REPLACE "; layer 24," "G1 X320 Y320 F1000\n; layer 24,"}
+{REPLACE "; layer 24," "M0\n ; layer 24,"}
+
+;layer X is where you want the pause. G1 X Y is where the nozzle will stay till you continue the print.
+;In simplify 3D input this code in settings -> script -> post processing.
+; change these setting accordingly to your project.
+;before use in octoprint make sure the settings/ firmware specific setting does not have M0 as blocked command.
